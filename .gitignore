@@ -1,0 +1,9 @@
+node_modules/
+data/
+report.json
+test-report.json
+.env
+.venv/
+reports/
+received/
+__pycache__/
