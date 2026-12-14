@@ -5,7 +5,7 @@ services:
     image: jenkins/jenkins:lts-jdk21
     container_name: ${REG}-jenkins-controller
     ports:
-      - "8080:8080"
+      - "8090:8080"
     volumes:
       - jenkins-home:/var/jenkins_home
     networks: [jenkins-net]
